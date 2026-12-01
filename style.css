@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(139, 98, 74)
+}
+
+.titulo_principal{
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 50px;
+  text-align: center;
+  color:rgb(134, 23, 23);
+  text-shadow: 1px 4px 2px rgb(59, 32, 22);
+}
+
+.titulo_secundario{
+  font-family: "Lexend", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 30px;
+  text-align: center;
+  color:rgb(80, 52, 36);
+}
+
+.div_enorme{
+    margin-top: 3%;
+    margin-left: 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr
+}
+
+.div_menores{
+    display: flex;
+    flex-direction: column;
+    font-family: "Lexend", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 30px;
+}
+
+.imagens{
+    width: 50%;
+    height: 300px;
+    border-radius: 20px;
+    transition: all 0.2s ease-in-out;
+    border: 10px solid rgb(26, 17, 13);
+    border-top: 0;
+    border-left:0;
+}
+
+.imagens:hover{
+    width: 52%;
+    height: 310px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.button{
+    border-color: rgb(59, 39, 28);
+    border-radius: 60px;
+    margin-bottom: 30px;
+    width: 50%;
+    height: 30px;
+    background-color: rgb(80, 52, 36);
+    color: white;
+}
+
+button:hover{
+    background-color: rgb(59, 39, 28);
+    cursor: pointer;
+    height: 35px;
+    width: 52%;
+    color: rgb(161, 159, 159);
+     transition: all 0.2s ease-in-out;
+}
+
+.preco{
+    font-family: "Lexend", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-size: 20px;
+  color: rgb(66, 43, 30);
+  margin-bottom: 10px;
+  margin-left: 5%
+}

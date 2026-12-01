@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <title>Minha loja</title>
+</head>
+<body>
+    <h1 class="titulo_principal">LIVRARIA</h1>
+    <h3 class="titulo_secundario">Livros disponíveis na nossa loja!!!</h3>
+
+    <div class="div_enorme">
+
+    <div class="div_menores">
+        <p class="preco">Preço: R$ 85,99</p>
+    <img class="imagens" src="https://m.media-amazon.com/images/I/61jgm6ooXzL._AC_UF1000,1000_QL80_.jpg" width="200">
+    <button class="button" onclick="comprarHarry()">Comprar: Harry Potter</button>
+</div>
+
+<div class="div_menores">
+    <p class="preco">Preço: R$ 55,99</p>
+    <img class="imagens" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv2x7eIoUuZ6bqKAxA8Q8CRoElSdxm7sRAsLXoCl5Gcw&s=10" width="200">
+    <button class="button" onclick="comprarCoraline()">Comprar: Coraline</button>
+</div>
+
+<div class="div_menores">
+    <p class="preco">Preço: R$ 82,99</p>
+    <img class="imagens" src="https://m.media-amazon.com/images/I/91cUKFkOBsL._AC_UF1000,1000_QL80_.jpg" width="200">
+    <button class="button" onclick="comprarOz()">Comprar: O Mágico de Oz</button>
+</div>
+
+<div class="div_menores">
+    <p class="preco">Preço: R$ 105,99</p>
+    <img class="imagens" src="https://m.media-amazon.com/images/I/91g9Dvtf+jL._AC_UF1000,1000_QL80_.jpg" width="200">
+    <button class="button" onclick="comprarIT()">Comprar: IT - A Coisa</button>
+</div>
+
+<div class="div_menores">
+    <p class="preco">Preço: R$ 120,99</p>
+    <img class="imagens" src="https://m.media-amazon.com/images/I/91RMqWB-CTL.jpg" width="200">
+    <button class="button" onclick="comprarAnne()">Comprar: Diário de Anne Frank</button>
+</div>
+
+<div class="div_menores">
+    <p class="preco">Preço: R$ 65,99</p>
+    <img class="imagens" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROEWGUIWVMSnp3Ic19-JTbA4cRqxNmKLiRkw-nCqm2TQ&s=10" width="200">
+    <button class="button" onclick="comprarDom()">Comprar: Dom Casmurro</button>
+</div>
+
+<div class="div_menores">
+    <p class="preco">Preço: R$ 97,99</p>
+    <img class="imagens" src="https://m.media-amazon.com/images/I/71QLwli7GUL.jpg" width="200">
+    <button class="button" onclick="comprarMetamorfose()">Comprar: A Metamorfose</button>
+</div>
+
+<div class="div_menores">
+    <p class="preco">Preço: R$ 110,99</p>
+    <img class="imagens" src="https://m.media-amazon.com/images/I/81mOya9H93L._UF1000,1000_QL80_.jpg" width="200">
+    <button class="button" onclick="comprarOdisseia()">Comprar: A Odisséia</button>
+</div>
+
+</div>
+
+<script>
+    class livro {
+        constructor(nomeProduto, preco, estoque) {
+            this.nome = nomeProduto;
+            this.preco = preco;
+            this.estoque = estoque;
+        }
+
+        comprar() {
+            if (this.estoque > 0) {
+                this.estoque = this.estoque - 1;
+
+                alert("Você comprou: " + this.nome +
+                    ". Restam: " + this.estoque +
+                    " cópias do mesmo livro");
+            } else {
+                alert("As cópias do livro: " + this.nome +
+                    " acabaram. Não é possível realizar a compra :(");
+            }
+        }
+    }
+
+    const Harry_Potter = new livro("Harry Potter", 85.99, 50);
+    const Coraline = new livro("Coraline", 55.99, 80);
+    const O_Mágico_de_OZ = new livro("O Mágico de Oz", 82.99, 90);
+    const IT_A_coisa = new livro("IT - A Coisa", 105.99, 50);
+    const Diário_de_Anne_Frank = new livro("Diário de Anne Frank", 120.99, 100);
+    const Alice_no_país_das_maravilhas = new livro("Alice no País das Maravilhas", 48.99, 90);
+    const Dom_Casmurro = new livro("Dom Casmurro", 65.99, 200);
+    const A_metamorfóse = new livro("A Metamorfose", 97.99, 80);
+    const A_odisséia = new livro("A Odisséia", 110.99, 70);
+
+    function comprarHarry() {
+        Harry_Potter.comprar();
+    }
+
+    function comprarCoraline() {
+        Coraline.comprar();
+    }
+
+    function comprarOz() {
+        O_Mágico_de_OZ.comprar();
+    }
+
+    function comprarIT() {
+        IT_A_coisa.comprar();
+    }
+
+    function comprarAnne() {
+        Diário_de_Anne_Frank.comprar();
+    }
+
+    function comprarAlice() {
+        Alice_no_país_das_maravilhas.comprar();
+    }
+
+    function comprarDom() {
+        Dom_Casmurro.comprar();
+    }
+
+    function comprarMetamorfose() {
+        A_metamorfóse.comprar();
+    }
+
+    function comprarOdisseia() {
+        A_odisséia.comprar();
+    }
+</script>
+</script>
